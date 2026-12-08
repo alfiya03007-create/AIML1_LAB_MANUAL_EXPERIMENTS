@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Registration Form</title>
+    </head>
+    <body>
+        <hr>
+        <link rel="stylesheet" href="inclass.css">
+        <form  action="./response.html" target]="_blank" method="post"
+       name="">
+            <h1>Hotel room booking form</h1>
+            <br><br>
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname"
+            placeholder="enter your name">
+            <br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"
+            placeholder="enter your email">
+            <br><br>
+            <label for="tel">Phone:</label>
+        <input type="tel" name="tel" id="tel" required>
+        <br><br>
+        <label for="check in date">Check in Date:</label>
+        <input type="date" id="check in date" name="check in date">
+        <br><br>
+        <label for="check out date">Check out Date:</label>
+        <input type="date" id="check out date" name="check out date">
+        <br><br>
+        <label for="room_type">choose your preferred room</label>
+        <select id="room_type" name="room_type">
+            <option value="Single Room">Single Room</option>
+            <option value="Double Room">Double Room</option>
+            <option value="Triple Room">Triple Room</option>
+            <option value="Suite">Suite</option>
+        </select>
+        <br><br>
+        <label for="Number of Guests">Number of Guests:</label>
+        <input type="number" name="Number of guests" id="Number of Guests">
+        <br><br>
+        <label for="special requests">Special Requests</label>
+        <textarea name="special requests" id="special requests"></textarea>
+        <br><br>
+         <input type="submit" value="Book Now">
+        <input type="Reset" value="Reset Form">       
+
+        </form>
+        <hr>
+    </body>
+</html>
